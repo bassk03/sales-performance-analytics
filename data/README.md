@@ -1,3 +1,1 @@
-# Dataset
-
-Dataset source, schema, and usage permissions will be documented here.
+Synthetic retail dataset generated for SQL practice with seed 42. No real customer data. Free to use and share for this portfolio. Each order has one product; prices and costs are USD. Dates span 2025.

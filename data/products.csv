@@ -1,0 +1,7 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Laptop,Electronics,850,600
+2,Monitor,Electronics,220,140
+3,Keyboard,Accessories,55,25
+4,Mouse,Accessories,30,12
+5,Desk,Furniture,320,190
+6,Chair,Furniture,180,95
